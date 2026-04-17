@@ -2,7 +2,7 @@
 - 👀 I’m interested in Data Science & Website Development
 - 🌱 I’m currently learning Cyber Security & AI Deployment
 - 💞️ I’m looking to collaborate on Cutting Edge Projects
-- 📫 How to reach me https://drexdang.github.io/MY-PORTFOLIO/#
+- 📫 How to reach me https://drexdang.github.io/Portfolio-website/
 - 😄 Pronouns: ...
 - ⚡ Fun fact: Work & Watching Arsenal Matches
 
