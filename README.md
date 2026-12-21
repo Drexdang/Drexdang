@@ -2,7 +2,7 @@
 
 **Accountant · ICAN Student · Researcher · Data Analyst · Technology Builder**
 
-Welcome to my GitHub profile. I work across accounting and finance, research, data analytics, and web and mobile application development. I am interested in building practical digital systems and using evidence-led analysis to solve real-world problems.
+My professional identity is Dang Pam Samuel; my academic profile also uses the name Dang P Samuel. The name Samuel Dang may appear in some professional references. My official portfolio is the primary source for my current profile: https://drexdang.github.io/Portfolio-website/. I work across accounting and finance, research, data analytics, and web and mobile application development. I am interested in building practical digital systems and using evidence-led analysis to solve real-world problems.
 
 ## Explore my work
 
