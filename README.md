@@ -1,12 +1,33 @@
-- 👋 Hi, I’m @Drexdang
-- 👀 I’m interested in Data Science & Website Development
-- 🌱 I’m currently learning Cyber Security & AI Deployment
-- 💞️ I’m looking to collaborate on Cutting Edge Projects
-- 📫 How to reach me https://drexdang.github.io/Portfolio-website/
-- 😄 Pronouns: ...
-- ⚡ Fun fact: Work & Watching Arsenal Matches
+# Dang Pam Samuel
 
-<!---
-Drexdang/Drexdang is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Accountant · ICAN Student · Researcher · Data Analyst · Technology Builder**
+
+Welcome to my GitHub profile. I work across accounting and finance, research, data analytics, and web and mobile application development. I am interested in building practical digital systems and using evidence-led analysis to solve real-world problems.
+
+## Explore my work
+
+- **[Official portfolio — Dang Pam Samuel](https://drexdang.github.io/Portfolio-website/)**  
+  My professional profile, education, experience, research interests and digital projects.
+- **[Academic profile](https://plateaustategov.academia.edu/SAMUELDANG)**  
+  Research topics and academic work.
+- **[LinkedIn](https://www.linkedin.com/in/samuel-dang-b30095237/)**  
+  Professional background and connections.
+
+## Areas of interest
+
+- Accounting, finance and business accounting systems
+- Public finance, fiscal policy and economic research
+- Data science, machine learning and analytics
+- Web and mobile application development
+- Fintech and digital products
+
+## Selected projects
+
+- **Naija Connect** — community application built for Android and iOS users.
+- **FluxPay Digital Solution** — fintech application currently in development.
+- **Integrated Business Accounting Application** — connected business and accounting workflows.
+- **Pocket Accountant and other Android builds** — selected downloadable application projects are available through my [portfolio](https://drexdang.github.io/Portfolio-website/).
+
+## Connect
+
+For professional enquiries and collaboration, visit my [official portfolio](https://drexdang.github.io/Portfolio-website/) or connect through [LinkedIn](https://www.linkedin.com/in/samuel-dang-b30095237/).
